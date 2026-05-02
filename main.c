@@ -22,7 +22,23 @@ int main() {
             printf("Masukkan dua angka: ");
             scanf("%f %f", &a, &b);
         }
-        // Logika switch case akan dikembangkan di commit berikutnya
+        switch(pilihan) {
+        case 1:
+            printf("Hasil: %.2f\n", tambah(a, b));
+            break;
+        case 2:
+            // Akan diisi oleh Anggota 2
+            printf("Fungsi Kurang segera hadir.\n");
+            break;
+        case 3:
+            // Akan diisi oleh Anggota 2
+            printf("Fungsi Kali segera hadir.\n");
+            break;
+        case 4:
+            // Akan diisi oleh Anggota 3
+            printf("Fungsi Bagi segera hadir.\n");
+            break;
+    }
     } while (pilihan != 5);
     return 0;
 }
